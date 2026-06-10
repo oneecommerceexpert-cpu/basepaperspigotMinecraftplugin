@@ -1,0 +1,6 @@
+name: MyFirstPlugin
+version: 1.0
+main: com.example.myplugin.MyPlugin
+api-version: '1.21'
+author: Sunny
+description: A plugin that handles join and block break events!
